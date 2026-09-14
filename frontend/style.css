@@ -1,0 +1,76 @@
+:root {
+  --navy: #1f3b5c;
+  --gray: #555555;
+  --bg: #fafafa;
+  --max-width: 720px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px 80px;
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #222;
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+.resume {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.resume__header h1 {
+  margin-bottom: 4px;
+  color: var(--navy);
+}
+
+.resume__title {
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.resume__contact {
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+.resume__contact a {
+  color: var(--navy);
+}
+
+section {
+  margin-top: 28px;
+}
+
+section h2 {
+  font-size: 1.1rem;
+  color: var(--navy);
+  border-bottom: 2px solid var(--navy);
+  padding-bottom: 4px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.visitor-counter {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  padding: 10px;
+  background: var(--navy);
+  color: white;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 16px 12px 80px;
+  }
+}

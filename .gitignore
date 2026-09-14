@@ -1,0 +1,15 @@
+# Terraform
+infra/.terraform/
+infra/.terraform.lock.hcl
+infra/terraform.tfstate
+infra/terraform.tfstate.backup
+infra/build/
+infra/*.tfvars
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Divers
+.DS_Store

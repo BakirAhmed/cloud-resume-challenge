@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Bakir — CV</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="resume">
+    <header class="resume__header">
+      <h1>Ahmed Bakir</h1>
+      <p class="resume__title">Alternant Administrateur Systèmes, Réseaux &amp; Cloud</p>
+      <p class="resume__contact">
+        ahmed.bakir@ecoles-epsi.net · Ambérieux-en-Dombes (région lyonnaise) ·
+        <a href="https://linkedin.com/in/ahmed-bk">LinkedIn</a> ·
+        <a href="https://github.com/BakirAhmed">GitHub</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>À propos</h2>
+      <p>
+        Étudiant ingénieur en Mastère Expert Architecte Virtualisation Cloud (EPSI Lyon),
+        diplômé ingénieur en Génie des Communications et des Réseaux (ENIG), certifié AWS
+        (Cloud Practitioner, Solutions Architect Associate) et CCNA. À la recherche d'une
+        alternance Administration Systèmes, Réseaux &amp; Cloud.
+      </p>
+    </section>
+
+    <section>
+      <h2>Compétences</h2>
+      <ul>
+        <li>Systèmes &amp; virtualisation : Linux, Windows Server, Active Directory, VMware</li>
+        <li>Réseaux : Cisco, Huawei, BGP, OSPF, EIGRP, MPLS</li>
+        <li>Cloud AWS : EC2, VPC, S3, ALB, IAM, Lambda, DynamoDB, CloudFront</li>
+        <li>Infrastructure as Code : Terraform</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Ce site</h2>
+      <p>
+        Réalisé dans le cadre du
+        <a href="https://cloudresumechallenge.dev/" target="_blank" rel="noopener">Cloud Resume Challenge</a> :
+        frontend statique S3/CloudFront en HTTPS, API serverless (API Gateway + Lambda Python),
+        compteur de visites sur DynamoDB avec incrémentation atomique, infrastructure 100%
+        Terraform, déploiement automatisé via GitHub Actions.
+        Code source : <a href="https://github.com/BakirAhmed/cloud-resume-challenge">GitHub</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="visitor-counter">
+    Nombre de visites : <span id="visitor-count">…</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
